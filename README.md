@@ -1,210 +1,57 @@
-<div align="center">
+# Hi, I'm Sathwik 👋
 
-# 👋 Sathwik Kolli
+**AI Engineer** · LLM agents, RAG and evals · audio & speech AI specialist
 
-### Machine Learning Researcher • Speech AI • Anomaly Detection • Trustworthy AI
+I build AI systems and then prove they work. That means agents and retrieval pipelines where grounding is enforced in code, evaluation harnesses that catch failures before users do, and production AI features in the field of audio authenticity.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://sathwikkolli.github.io)
-[![LinkedIn](https://img.shields.io/badge/💼_Connect_on_LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/sathwik-kolli-427669214/)
-[![Email](https://img.shields.io/badge/📧_Send_Email-D14836?style=for-the-badge)](mailto:sathwik.kolli180703@gmail.com)
+- 🧑‍💻 **Research Engineer at [FakeXpose](https://github.com/FakeXpose-ai)**: production audio watermarking and provenance (FastAPI, React, faster-whisper, C2PA)
+- 🔬 **Research Assistant, ISSF Lab, U-M Dearborn**: robustness of speech deepfake detectors on Great Lakes HPC
+- 🎓 MS in Computer & Information Science, University of Michigan–Dearborn (4.0 GPA, May 2027)
+- 🔭 **Open to:** AI Engineer · Applied AI / LLM Engineer · ML Engineer · Speech & Audio ML roles (full-time from mid-2027, internships before then)
 
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=Building+Trustworthy+AI+Systems;Detecting+Audio+Deepfakes;Self-Supervised+Learning+Researcher;Anomaly+Detection+Specialist" alt="Typing SVG" />
-
-</div>
-
----
-
-## 🎯 Research Focus
-
-<table>
-<tr>
-<td width="50%">
-
-### 🔬 Primary Research
-
-**Focus:** Synthetic Speech and Audio Deepfake Detection  
-**Approach:** Self-Supervised Representation Learning  
-**Methods:**
-
-- One-Class Classification  
-- DeepSVDD and centroid-based models  
-- Representation learning using SSL embeddings  
-- Distribution modeling and anomaly scoring  
-
-**Objective:** Building reliable and trustworthy AI systems  
-
-</td>
-
-<td width="50%">
-
-### 🎯 Current Objectives
-
-- 🧠 Learning discriminative embeddings using WavLM and SSL models  
-- 🛡️ Developing DeepSVDD-based anomaly detection systems  
-- ⚡ Building GPU-accelerated ML pipelines using PyTorch  
-- 📊 Evaluating models on large-scale speech datasets  
-- 🔐 Improving robustness against synthetic and spoofed speech  
-
-</td>
-</tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sathwikkolli-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikkolli/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sathwikkolli.github.io-222?logo=githubpages&logoColor=white)](https://sathwikkolli.github.io)
+[![Email](https://img.shields.io/badge/Email-sathwik.kolli180703%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:sathwik.kolli180703@gmail.com)
 
 ---
 
-## 🚀 Featured Projects
+## 🤖 AI engineering
 
-<details open>
-<summary><b>🎙️ Audio Deepfake Detection System</b></summary>
-<br>
+### [Main Street Sparring Partner](https://github.com/Sathwikkolli/main-street-sparring-partner): a live research agent ([try it](https://sathwikkolli-main-street-sparring-partner-app-ekbpqt.streamlit.app/))
+Before a Detroit founder signs a lease, a Claude agent researches their block live with Tavily, asks the three questions they're least ready for, and writes a cited readiness report.
+- Claude **tool-calling agent loop** (search / extract / record / finish) with hard budgets and prompt caching
+- **Grounding enforced in code**: quotes and numbers must appear in the source, and the model never writes links
+- **LLM eval harness** with simulated founders and a prompt-injection pitch. First run: 0 invalid citations and 100% of quotes verified. It also found a bias it hasn't fixed yet, and the README reports it.
+- 66 tests in GitHub Actions CI, deployed on Streamlit Community Cloud
 
-Advanced anomaly detection pipeline for identifying synthetic speech using self-supervised embeddings.
+`Claude API` `Tavily` `Python` `Streamlit` `pytest` `GitHub Actions`
 
-**Architecture Overview:**
+### [Audio Research RAG](https://github.com/Sathwikkolli/audio_rag): RAG from scratch, without LangChain
+Question answering over 21 audio-watermarking and deepfake papers with page-level citations, plus an experiment on retrieving scientific figures (CLIP vs SigLIP vs vision-LLM descriptions).
 
-```mermaid
-graph LR
-    A[Audio Input] --> B[SSL Embedding Extraction]
-    B --> C[Feature Processing]
-    C --> D[DeepSVDD Model]
-    D --> E[Anomaly Score]
-    E --> F[Detection Output]
-```
+`ChromaDB` `BGE embeddings` `Groq` `PyMuPDF` `SLURM`
 
-**Key Features:**
-
-- Self-supervised representation learning
-- One-class anomaly detection framework
-- GPU-accelerated training and inference
-- Scalable feature extraction pipeline
-
-**Tech Stack:** PyTorch • WavLM • DeepSVDD • CUDA • NumPy
-
-</details>
-
-<details>
-<summary><b>⚡ Speech Embedding Infrastructure</b></summary>
-<br>
-
-Scalable GPU pipeline for extracting and processing speech embeddings.
-
-**Capabilities:**
-
-| Feature | Description |
-|---------|-------------|
-| GPU Processing | Accelerated embedding extraction |
-| Large-scale Data | Efficient handling of speech datasets |
-| Feature Engineering | Optimized embedding pipelines |
-| Model Integration | Direct integration with ML models |
-
-**Tech Stack:** PyTorch • Linux • CUDA • HPC
-
-</details>
+**Also:** [biomedical NER & summarization with hallucination checks](https://github.com/Sathwikkolli/-biomed-nlp-project) (SciSpaCy, DistilBART, ROUGE) · [LLM-powered speaker audio collector](https://github.com/Sathwikkolli/audio_scraping) (Groq, async, Silero VAD)
 
 ---
 
-## 💻 Technical Expertise
+## 🎙️ Audio & speech AI (my specialty)
 
-<div align="center">
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-
-### Machine Learning and AI
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Systems and Infrastructure
-
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![HPC](https://img.shields.io/badge/HPC-0071C5?style=for-the-badge&logo=ibm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
+| Project | What it shows |
+|---|---|
+| [Telephone-channel robustness benchmark](https://github.com/Sathwikkolli/Narrow-Frequency-Range-Clone) | 71k-trial evaluation of six deepfake detectors on phone-band audio: the EER of one detector rose from 4.6% to 35.7%, and a fixed threshold hid up to 40% false rejections |
+| [AudioSeal reproduction](https://github.com/Sathwikkolli/audioseal-repro) | Meta's watermarking model reimplemented to exact output parity, with a 4,557-hour data pipeline |
+| [Watermark evaluation & calibration](https://github.com/Sathwikkolli/WM_compare) | Neural vs. classical (psychoacoustic spread-spectrum) watermarks at equal quality across 66 attacks; a pre-registered null test with 0/300 false positives; found that a published detector never checks its key |
+| [AURA](https://github.com/Sathwikkolli/aura_watermark) | A deep audio watermark implemented from a 2026 paper: Conformer + GAN training, 219 unit tests |
+| [One-class deepfake detection](https://github.com/Sathwikkolli/OneClass) | Speaker-specific detectors trained on real speech only, plus where they fail in the wild |
 
 ---
 
-## 🐍 Contribution Snake
+## 🧰 Tools I use
 
-<div align="center">
-
-<img src="https://github.com/Sathwikkolli/Sathwikkolli/blob/output/github-contribution-grid-snake.svg" alt="snake animation"/>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sathwikkolli&theme=github_dark"/>
-
-<br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sathwikkolli&theme=github_dark"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sathwikkolli&theme=github_dark"/>
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sathwikkolli&theme=react-dark"/>
-
-</div>
-
----
-
-## 🔬 Active Research Areas
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 🎙️ Speech AI
-
-Self-supervised learning and representation learning for speech analysis
-
-</td>
-<td width="33%" align="center">
-
-### 🛡️ Deepfake Detection
-
-Anomaly detection using one-class classification and embedding models
-
-</td>
-<td width="33%" align="center">
-
-### ⚡ Scalable ML Systems
-
-GPU-accelerated training pipelines and large-scale ML infrastructure
-
-</td>
-</tr>
-</table>
-
----
-
-## 🤝 Connect with Me
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_Visit_Portfolio-FF5722?style=for-the-badge)](https://sathwikkolli.github.io)
-[![LinkedIn](https://img.shields.io/badge/💼_Connect_on_LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/sathwik-kolli-427669214/)
-[![Email](https://img.shields.io/badge/📧_Send_Email-D14836?style=for-the-badge)](mailto:sathwik.kolli180703@gmail.com)
-
-
-<br>
-
-**Building reliable and scalable machine learning systems through research and engineering.**
-
-</div>
+- **Languages:** Python · TypeScript · SQL · C++ · Java · Bash
+- **LLMs & agents:** Claude API (tool use, structured outputs, prompt caching) · OpenAI API · LangChain · MCP · Tavily · Groq · prompt engineering · LLM evals · prompt-injection testing
+- **RAG & retrieval:** vector databases (ChromaDB) · embeddings (BGE, sentence-transformers) · chunking · semantic search · CLIP / SigLIP
+- **Backend & web:** FastAPI · REST APIs · SQLAlchemy · PostgreSQL · React · NestJS · Streamlit
+- **ML & audio:** PyTorch · TensorFlow · scikit-learn · HuggingFace Transformers · faster-whisper · torchaudio · WavLM / XLS-R · signal processing
+- **MLOps & infra:** Docker · AWS / GCP · GitHub Actions CI/CD · pytest · Git · Linux · SLURM on HPC · CUDA GPUs (A40 / V100, mixed precision)
